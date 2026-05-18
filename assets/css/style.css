@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: monospace;
+}
+
+#info {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    z-index: 100;
+    user-select: none;
+}
+
+canvas {
+    display: block;
+}
